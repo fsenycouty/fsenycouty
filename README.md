@@ -6,12 +6,10 @@
 
 Développeur d'applications en fin de formation (Concepteur Développeur d'Applications, école O'Clock), actuellement en stage dans une agence web. Je conçois des API en TypeScript, avec leur base PostgreSQL, leurs tests et leur documentation, et je sais aussi construire l'interface en React.
 
-| | |
-| --- | --- |
-| **Poste recherché** | Développeur, de préférence backend |
-| **Disponibilité** | À partir de mi-janvier 2027 |
-| **Lieu** | Télétravail complet, ou sur site à moins de 30 km d'Arthez-de-Béarn (Pyrénées-Atlantiques) |
-| **Contact** | [LinkedIn](https://www.linkedin.com/in/fsenycouty) |
+- **Poste recherché :** Développeur, de préférence backend
+- **Disponibilité :** À partir de mi-janvier 2027
+- **Lieu :** Télétravail complet, ou sur site à moins de 30 km d'Arthez-de-Béarn (Pyrénées-Atlantiques)
+- **Contact :** [LinkedIn](https://www.linkedin.com/in/fsenycouty)
 
 ## ⭐ En ce moment : AutoReport, mon projet de stage
 
