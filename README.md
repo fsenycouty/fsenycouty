@@ -1,134 +1,80 @@
 <p align="center">
-  <img src="assets/banniere.svg" alt="Fabrice Seny-Couty, développeur d'applications, API et web" width="100%">
+  <img src="assets/banniere.svg" alt="Fabrice Seny-Couty, développeur d'applications, orientation backend, disponible mi-janvier 2027" width="100%">
 </p>
 
 ## 👋 Bonjour, moi c'est Fabrice
 
-Je suis concepteur développeur d'applications, en formation à l'école O'Clock. Je construis des API et des applications web, de la base de données à l'interface, avec une préférence pour le backend.
+Développeur d'applications en fin de formation (Concepteur Développeur d'Applications, école O'Clock), actuellement en stage dans une agence web. Je conçois des API en TypeScript, avec leur base PostgreSQL, leurs tests et leur documentation, et je sais aussi construire l'interface en React.
 
-🔎 **Je cherche un poste de développeur, de préférence backend**, en télétravail complet ou sur site à moins de 30 km d'Arthez-de-Béarn (Pyrénées-Atlantiques).
+| | |
+| --- | --- |
+| **Poste recherché** | Développeur, de préférence backend |
+| **Disponibilité** | À partir de mi-janvier 2027 |
+| **Lieu** | Télétravail complet, ou sur site à moins de 30 km d'Arthez-de-Béarn (Pyrénées-Atlantiques) |
+| **Contact** | [LinkedIn](https://www.linkedin.com/in/fsenycouty) |
 
-## 🏠 Autonome à distance
+## ⭐ En ce moment : AutoReport, mon projet de stage
 
-En télétravail complet, mon travail doit pouvoir se suivre et se vérifier sans réunion. Voici comment je m'y prends, avec des exemples à consulter.
+Application de rapports développée chez H-Tic, agence web. Chaque client se connecte et retrouve au même endroit les chiffres de son site et de ses réseaux. L'agence y gère ses clients, leurs accès et leurs bilans.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🌿 Git**
-
-Une branche par sujet, des commits explicites, des pull requests relues en équipe avant fusion.
-
-[Voir l'historique de Je s'appelle Graine](https://github.com/fsenycouty/je-s-appelle-graine/commits)
-
-</td>
-<td width="50%" valign="top">
-
-**✅ Tests automatisés**
-
-À chaque push, GitHub Actions relance le lint et les tests. Le déploiement ne part que s'ils passent.
-
-[Voir les exécutions de Pokédex API](https://github.com/fsenycouty/pokedex/actions)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**📚 Documentation**
-
-Un projet doit pouvoir être installé, testé et déployé sans avoir à me poser la question.
-
-[Installation](https://github.com/fsenycouty/je-s-appelle-graine/blob/HEAD/INSTALLATION.md) · [Plan de tests](https://github.com/fsenycouty/je-s-appelle-graine/blob/HEAD/docs/tests/PLAN-DE-TESTS.md) · [Déploiement](https://github.com/fsenycouty/je-s-appelle-graine/blob/HEAD/DEPLOIEMENT.md)
-
-</td>
-<td width="50%" valign="top">
-
-**📝 Suivi**
-
-Un carnet de bord : ce qui est fait, les décisions prises, ce qui reste à faire.
-
-[Lire mon carnet de bord](https://github.com/fsenycouty/je-s-appelle-graine/blob/HEAD/CARNET-DE-BORD-FABRICE.md)
-
-</td>
-</tr>
-</table>
-
-## ⭐ Mon projet de stage : AutoReport
-
-**Application de rapports développée pendant mon stage chez H-Tic, agence web.** Chaque client se connecte et retrouve les chiffres de son site et de ses réseaux au même endroit. L'agence y gère ses clients, leurs accès et leurs bilans.
-
-- 📊 **Données réunies :** Google Analytics 4, Search Console, fiche Google, Facebook et Instagram, synchronisés chaque nuit par un worker séparé de l'API.
-- 🔐 **Accès protégés :** droits par client, invitations, double authentification pour les administrateurs.
-- 📄 **Bilans :** export PDF et brouillon de bilan rédigé avec l'aide de l'IA.
-- ✅ **Qualité :** lint, typage, tests et tests de bout en bout (Playwright) lancés par GitHub Actions.
+- **Données :** Google Analytics 4, Search Console, fiche Google, Facebook et Instagram, synchronisés chaque nuit par un worker séparé de l'API.
+- **Sécurité :** droits par client, invitations, double authentification pour les administrateurs.
+- **Bilans :** export PDF, et brouillon de texte généré par IA que l'agence relit.
+- **Qualité :** environ 700 tests automatisés, lancés par GitHub Actions avec le lint et le typage.
 
 `TypeScript` `React` `Express` `PostgreSQL` `Zod` `Docker` `Playwright`
 
-🔒 *Code privé, car il appartient au contexte de l'agence. Je peux en présenter l'architecture et mes choix techniques en entretien.*
+*Le code est privé, car il appartient au contexte de l'agence. Je peux en présenter l'architecture et mes choix techniques en entretien.*
 
-## 🚀 Autres projets
+## 🚀 Projets à consulter
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [Je s'appelle Graine](https://github.com/fsenycouty/je-s-appelle-graine) : site e-commerce, équipe de cinq
 
-### 🌳 [Je s'appelle Graine](https://github.com/fsenycouty/je-s-appelle-graine)
+Vente d'arbres à planter, du catalogue au suivi de commande, réalisée en trois sprints. J'étais Scrum Master et développeur.
 
-Site e-commerce autour de la reforestation, réalisé à cinq en trois sprints. J'y étais Scrum Master et développeur.
+- **Ma part :** connexion et droits d'accès, compte client, suivi et administration des commandes, emails.
+- **À regarder :** les [236 tests de l'API](https://github.com/fsenycouty/je-s-appelle-graine/blob/HEAD/docs/tests/PLAN-DE-TESTS.md), et le SQL écrit à la main, sans ORM.
 
-**Ma part :** connexion et droits d'accès, compte client, suivi et administration des commandes, emails, tests.
+`Next.js` `Express` `TypeScript` `PostgreSQL` `Docker` `Nginx`
 
-`Next.js` `Express` `TypeScript` `PostgreSQL` `Docker`
+### [Pokédex API](https://github.com/fsenycouty/pokedex) : API REST, projet individuel
 
-</td>
-<td width="50%" valign="top">
+151 Pokémon à consulter et des équipes à composer, avec comptes utilisateurs. Seul le propriétaire d'une équipe peut la modifier.
 
-### 🎮 [Pokédex API](https://github.com/fsenycouty/pokedex)
-
-API REST pour consulter 151 Pokémon et composer ses équipes, avec comptes utilisateurs. Projet individuel.
-
-**À essayer :** [la documentation Swagger](https://pokedex-api-vqq0.onrender.com/api/docs). Le premier chargement peut être lent.
+- **À essayer :** [la documentation Swagger](https://pokedex-api-vqq0.onrender.com/api/docs) ou [une réponse de l'API](https://pokedex-api-vqq0.onrender.com/pokemons/25). L'hébergement gratuit se met en veille : comptez jusqu'à 30 secondes au premier appel.
+- **À regarder :** la [chaîne d'intégration](https://github.com/fsenycouty/pokedex/actions), qui ne déploie que si le lint et les tests passent.
 
 `Express` `Sequelize` `PostgreSQL` `JWT` `Docker`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### Sites pour des indépendants
 
-### 🧱 [SC Plaquiste](https://github.com/fsenycouty/sc-plaquiste_vitrine-dev)
+- **[Peigne et bla-bla](https://github.com/fsenycouty/peigne-et-blabla_vitrine)**, coiffeuse à domicile : [site en ligne](https://www.peigneetblabla.fr). `Express` `EJS` `PostgreSQL`
+- **[SC Plaquiste](https://github.com/fsenycouty/sc-plaquiste_vitrine-dev)**, artisan plaquiste, en cours. `Next.js` `Express` `TypeScript` `PostgreSQL`
 
-Site vitrine d'un artisan plaquiste, en cours : formulaire de contact, avis Google et référencement local.
+## 🏠 Travailler avec moi à distance
 
-`Next.js` `Express` `TypeScript` `PostgreSQL`
+Mon travail peut se suivre et se vérifier sans réunion :
 
-</td>
-<td width="50%" valign="top">
-
-### ✂️ [Peigne et bla-bla](https://github.com/fsenycouty/peigne-et-blabla_vitrine)
-
-Site vitrine d'une coiffeuse à domicile : prestations, réalisations, avis et contact.
-
-`Express` `EJS` `Sequelize` `PostgreSQL`
-
-</td>
-</tr>
-</table>
+- **Git :** une branche par sujet, des commits explicites, des pull requests relues avant fusion. [Voir l'historique](https://github.com/fsenycouty/je-s-appelle-graine/commits)
+- **Tests :** chaque route est testée, y compris les refus d'accès et les erreurs. [Voir le plan de tests](https://github.com/fsenycouty/je-s-appelle-graine/blob/HEAD/docs/tests/PLAN-DE-TESTS.md)
+- **Documentation :** le projet s'installe et se déploie sans me poser de question. [Installation](https://github.com/fsenycouty/je-s-appelle-graine/blob/HEAD/INSTALLATION.md) · [Déploiement](https://github.com/fsenycouty/je-s-appelle-graine/blob/HEAD/DEPLOIEMENT.md)
+- **Suivi :** je note ce qui est fait, ce qui est décidé et ce qui reste. [Lire mon carnet de bord](https://github.com/fsenycouty/je-s-appelle-graine/blob/HEAD/CARNET-DE-BORD-FABRICE.md)
 
 ## 💻 Technologies
 
+**Backend**
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-417E38?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-444444?style=for-the-badge&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Frontend**
+
 ![React](https://img.shields.io/badge/React-23424D?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+**Outils**
+
 ![Docker](https://img.shields.io/badge/Docker-1D63ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-## 🌐 Me contacter
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/fsenycouty)
