@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+  <title id="t">Fabrice Seny-Couty, développeur d'applications, API et web</title>
+  <rect width="1200" height="300" rx="18" fill="#12302b"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="70" y="142" font-size="62" font-weight="700" fill="#f6f3ea">Fabrice Seny-Couty</text>
+    <text x="70" y="196" font-size="29" fill="#a9d3c5">Développeur d'applications, API et web</text>
+  </g>
+  <g font-family="Consolas, Menlo, monospace" font-size="23">
+    <text x="800" y="98" fill="#8fb5aa">GET /api/fabrice</text>
+    <text x="800" y="138" fill="#f2b05e">200 OK</text>
+    <text x="800" y="178" fill="#f6f3ea">{ "back": "Node.js",</text>
+    <text x="800" y="210" fill="#f6f3ea">  "front": "React",</text>
+    <text x="800" y="242" fill="#f6f3ea">  "data": "PostgreSQL" }</text>
+  </g>
+  <rect x="750" y="70" width="3" height="180" fill="#2f5a50"/>
+</svg>
