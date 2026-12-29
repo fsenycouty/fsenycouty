@@ -22,7 +22,7 @@ Application de rapports développée chez H-Tic, agence web. Chaque client se co
 
 `TypeScript` `React` `Express` `PostgreSQL` `Zod` `Docker` `Playwright`
 
-*Le code est privé, car il appartient au contexte de l'agence. Je peux en présenter l'architecture et mes choix techniques en entretien.*
+➡️ **[Architecture, choix techniques et difficultés résolues](https://github.com/fsenycouty/autoreport-presentation)** (le code est privé)
 
 ## 🚀 Projets à consulter
 
