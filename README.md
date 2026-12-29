@@ -55,7 +55,20 @@ Un carnet de bord : ce qui est fait, les décisions prises, ce qui reste à fair
 </tr>
 </table>
 
-## 🚀 Projets
+## ⭐ Mon projet de stage : AutoReport
+
+**Application de rapports développée pendant mon stage chez H-Tic, agence web.** Chaque client se connecte et retrouve les chiffres de son site et de ses réseaux au même endroit. L'agence y gère ses clients, leurs accès et leurs bilans.
+
+- 📊 **Données réunies :** Google Analytics 4, Search Console, fiche Google, Facebook et Instagram, synchronisés chaque nuit par un worker séparé de l'API.
+- 🔐 **Accès protégés :** droits par client, invitations, double authentification pour les administrateurs.
+- 📄 **Bilans :** export PDF et brouillon de bilan rédigé avec l'aide de l'IA.
+- ✅ **Qualité :** lint, typage, tests et tests de bout en bout (Playwright) lancés par GitHub Actions.
+
+`TypeScript` `React` `Express` `PostgreSQL` `Zod` `Docker` `Playwright`
+
+🔒 *Code privé, car il appartient au contexte de l'agence. Je peux en présenter l'architecture et mes choix techniques en entretien.*
+
+## 🚀 Autres projets
 
 <table>
 <tr>
